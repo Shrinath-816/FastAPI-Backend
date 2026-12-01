@@ -2,7 +2,7 @@
 
 A clean, production-ready REST API designed for product inventory management, built using **FastAPI**, **SQLAlchemy ORM**, and **Pydantic** data validation, with **PostgreSQL** as the database engine.
 
-----------------
+----------------------
 
 ## 🚀 Features
 
