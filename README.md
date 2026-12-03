@@ -12,7 +12,7 @@ A clean, production-ready REST API designed for product inventory management, bu
 * **Smart Data Seeding**: Evaluates if the target table is empty on startup and automatically seeds initial mock product records.
 * **Leaking Prevention**: Uses FastAPI’s dependency injection (`Depends`) to open and close sessions explicitly per request lifecycle.
 
-------------------------------
+--------------------------------
 
 ## 📁 Repository Architecture
 
